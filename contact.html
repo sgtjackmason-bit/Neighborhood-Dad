@@ -1,0 +1,52 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact • Woodridge Community Hub</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <div class="brand"><a href="index.html">Woodridge Community Hub</a></div>
+    <button class="button secondary mobile-toggle" onclick="toggleNav()">Menu</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discussions.html">Discussions</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Send a Message</h1>
+  <p>Use the form below to reach the organizers. Messages go to a secure inbox.</p>
+
+  <div class="card">
+    <div class="alert">
+      <strong>Action needed:</strong> Replace the placeholder below with your <em>Google Form</em> embed code (recommended, free & easy), or Formspree/Netlify Forms.
+    </div>
+    <!-- Replace the iframe below with your Google Form embed code -->
+    <iframe title="Contact Form Placeholder" srcdoc='\
+      <style>body{font-family:system-ui;padding:1rem;color:#333}</style>\
+      <h2>Contact form goes here</h2>\
+      <p>Create a Google Form (Name, Email, Message), click Send → Embed (</>) → Paste code here.</p>\
+    ' style="width:100%; height: 300px; border: 1px dashed #ccc; border-radius: 12px;"></iframe>
+
+    <p class="small">Alternative: add a mail link <a href="mailto:you@example.com">you@example.com</a> (replace with your email).</p>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="small">© 2025 Woodridge Community Hub</div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>

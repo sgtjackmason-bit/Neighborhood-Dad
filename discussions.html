@@ -1,0 +1,63 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Discussions • Woodridge Community Hub</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+<header>
+  <div class="container navbar">
+    <div class="brand"><a href="index.html">Woodridge Community Hub</a></div>
+    <button class="button secondary mobile-toggle" onclick="toggleNav()">Menu</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="discussions.html" aria-current="page">Discussions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="guidelines.html">Guidelines</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Community Discussions</h1>
+  <p>Start a thread, ask a question, or share an idea. Requires a quick sign-in to keep spam away.</p>
+
+  <div class="card">
+    <div class="alert">
+      <strong>Action needed:</strong> Set up Disqus (free) and replace <code>YOUR_DISQUS_SHORTNAME</code> below.
+    </div>
+    <div id="disqus_thread"></div>
+    <script>
+      /** Disqus embed — replace YOUR_DISQUS_SHORTNAME **/
+      var d = document, s = d.createElement('script');
+      s.src = 'https://YOUR_DISQUS_SHORTNAME.disqus.com/embed.js';
+      s.setAttribute('data-timestamp', +new Date());
+      (d.head || d.body).appendChild(s);
+    </script>
+    <noscript>Please enable JavaScript to view the <a href="https://disqus.com/" rel="nofollow">comments powered by Disqus.</a></noscript>
+  </div>
+
+  <div class="card">
+    <h3>Topics to get started</h3>
+    <ul>
+      <li>Neighborhood safety tips</li>
+      <li>Local events and meetups</li>
+      <li>Small business shout-outs</li>
+      <li>Volunteer opportunities</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="small">© 2025 Woodridge Community Hub</div>
+  </div>
+</footer>
+<script src="assets/script.js"></script>
+</body>
+</html>
